@@ -2,6 +2,18 @@
 
 This project showcases a React component that demonstrates the usage of Pollinations.ai's generative AI hooks for text, image, and chat generation.
 
+## Recap (2024)
+
+- **Sep 19–20, 2024:** first version: a Next.js playground for `usePollinationsText`, `usePollinationsImage` and
+  `usePollinationsChat`, with an Open Graph image, model selection, models fetched live and a "Copy code" button.
+- **Sep 21, 2024:** dynamic hooks, refreshed global styles, Enter sends in the hook inputs, Markdown rendering
+  tweaks and an updated TODO list.
+- **Sep 22, 2024:** hooks documentation reorganized into tabs, plus a `/legacy` page.
+- **Status:** no commits since Sep 22, 2024. Built on Next.js 14.2, React 18, Tailwind CSS 3 and
+  `@pollinations/react` 2.
+
+See [CHANGELOG.md](./CHANGELOG.md) for details.
+
 ## Features
 
 - **Text generation** using `usePollinationsText`
@@ -17,7 +29,7 @@ Follow the steps below to install and run the project:
 
 1. **Clone this repository**:
    ```bash
-   git clone https://github.com/diogo-karma/pollinations-react-doc
+   git clone https://github.com/chakra-gold/pollinations-react-doc
    cd pollinations-react-doc
    ```
 
@@ -35,7 +47,13 @@ Follow the steps below to install and run the project:
    yarn dev
    ```
 
-4. **Open the application**:
+4. **Build for production** (optional):
+   ```bash
+   npm run build
+   npm start
+   ```
+
+5. **Open the application**:
    Navigate to [http://localhost:3000](http://localhost:3000) in your browser to see the app in action.
 
 ## Usage
